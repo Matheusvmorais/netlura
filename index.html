@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix</title>
+    <link rel="stylesheet" href="styles.css" />
+    
+  </head>
+  <body>
+    <!-- Botão de toggle para Dark/Light Mode -->
+    <button
+      id="theme-toggle"
+      class="theme-toggle"
+      aria-label="Alternar tema escuro/claro"
+    >
+      <svg
+        class="theme-icon"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <!-- Ícone de Sol para modo claro -->
+        <circle class="sun-icon" cx="12" cy="12" r="5"></circle>
+        <line class="sun-icon" x1="12" y1="1" x2="12" y2="3"></line>
+        <line class="sun-icon" x1="12" y1="21" x2="12" y2="23"></line>
+        <line class="sun-icon" x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+        <line
+          class="sun-icon"
+          x1="18.36"
+          y1="18.36"
+          x2="19.78"
+          y2="19.78"
+        ></line>
+        <line class="sun-icon" x1="1" y1="12" x2="3" y2="12"></line>
+        <line class="sun-icon" x1="21" y1="12" x2="23" y2="12"></line>
+        <line class="sun-icon" x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+        <line class="sun-icon" x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        <!-- Ícone de Lua para modo escuro -->
+        <path
+          class="moon-icon"
+          d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
+        ></path>
+      </svg>
+    </button>
+
+    <main>
+      <section class="profiles-section">
+        <h1>Quem está assistindo?</h1>
+
+        <!-- Lista não ordenada contendo grupos de perfis -->
+        <ul class="profiles-container" role="list">
+          <!-- Grupo 1 de perfis em lista não ordenada -->
+          <li class="profiles-group" role="listitem">
+            <ul class="profiles" role="list">
+              <li class="profile" role="listitem">
+                <a href="catalogo/catalogo.html" class="profile-link">
+                  <figure>
+                    <img
+                      src="assets/perfil-1.png"
+                      alt="Esta imagem apresenta uma ilustração vintage em preto e branco de um personagem de desenho animado clássico com corpo redondo e luvas brancas."
+                    />
+                    <figcaption>Cristiane</figcaption>
+                  </figure>
+                </a>
+              </li>
+              <li class="profile" role="listitem">
+                <a href="catalogo/catalogo.html" class="profile-link">
+                  <figure>
+                    <img
+                      src="assets/perfil-2.png"
+                      alt="Esta imagem apresenta uma escultura detalhada e estilizada de um Chapeleiro Louco com pele roxa e trajes verdes, em meio a um cenário lúdico e gótico com relógios, portas e chaleiras."
+                    />
+                    <figcaption>Caio</figcaption>
+                  </figure>
+                </a>
+              </li>
+              <li class="profile" role="listitem">
+                <a href="catalogo/catalogo.html" class="profile-link">
+                  <figure>
+                    <img
+                      src="assets/perfil-3.png"
+                      alt="Uma charmosa ilustração de livro antropomórfico com óculos e gravata borboleta, em pé sobre um carrinho de biblioteca e lendo um pergaminho."
+                    />
+                    <figcaption>Tarcísio</figcaption>
+                  </figure>
+                </a>
+              </li>
+              <li class="profile" role="listitem">
+                <a href="catalogo/catalogo.html" class="profile-link">
+                  <figure>
+                    <img
+                      src="assets/perfil-4.png"
+                      alt="Uma mulher negra com cabelos crespos volumosos e uma bandana colorida sorri para a câmera, vestindo um cardigã azul-petróleo em uma biblioteca com estantes cheias de livros ao fundo."
+                    />
+                    <figcaption>Joice</figcaption>
+                  </figure>
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Script de tema escuro/claro -->
+    <script src="script.js"></script>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
